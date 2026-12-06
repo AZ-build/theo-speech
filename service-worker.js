@@ -1,7 +1,7 @@
 // Theo's Speech Adventure — offline app-shell caching.
 // Bump CACHE_NAME any time index.html changes so returning players get the
 // fresh version instead of getting stuck on an old cached copy.
-const CACHE_NAME = 'theo-speech-v1';
+const CACHE_NAME = 'theo-speech-v2';
 const ASSETS = [
   './',
   './index.html',
